@@ -6,7 +6,7 @@
 
 <p align="center">
  
-  <strong>Software Engineer | .NET Trainee @ ITI | 3rd Year Student @ FCAI-CU</strong>
+  <strong>Junior Software Engineer|AI Automation Engineer|.NET & React.js Trainee @ ITI | 4rd Year Student @FCAI-CU</strong>
 </p>
 
 ---
